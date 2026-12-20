@@ -1,0 +1,89 @@
+[
+  {
+    "id": "backend-fresher",
+    "inputs": {
+      "company": "Acme Cloud",
+      "role": "Backend Engineer",
+      "resume_text": "Arjun Rao\nBackend Developer (Fresher)\n\nSKILLS: Python, FastAPI, PostgreSQL, Docker, Git, REST APIs, pytest\n\nEXPERIENCE\nBackend Intern, Brightwave Labs (Jan 2026 - Present)\n- Built REST endpoints in FastAPI for an order-tracking service used by 3 internal teams.\n- Wrote 40 pytest tests and containerised the service with Docker.\n\nPROJECTS\nLibrary Manager API - FastAPI + PostgreSQL service with JWT authentication and role-based access.\nURL Shortener - Python service with Redis caching to reduce database reads.\n\nEDUCATION\nB.Tech Computer Science, 2022-2026, CGPA 8.4\n",
+      "jd_text": "Backend Engineer at Acme Cloud. You will design REST APIs in Python, work with PostgreSQL, deploy services on Kubernetes using CI/CD pipelines, and monitor them with Prometheus. Experience with message queues such as Kafka is a plus.",
+      "pages": [
+        {
+          "url": "https://example.com/acme-cloud-interview-1",
+          "text": "Acme Cloud Backend Engineer interview experience (campus, 2025)\nThe process had three rounds: an online assessment, a technical round and an HR round.\nRound 1 (Online Assessment): two coding questions. They asked me to find the longest substring without repeating characters, and a question on merging overlapping intervals.\nRound 2 (Technical): The interviewer asked me to explain the difference between PUT and PATCH. Then he asked how database indexes work and when an index can slow down writes. He also asked me to design a rate limiter for a REST API.\nRound 3 (HR): Tell me about yourself. Why do you want to join Acme Cloud? Where do you see yourself in five years?"
+        },
+        {
+          "url": "https://example.com/acme-cloud-interview-2",
+          "text": "Interview questions asked at Acme Cloud - backend role\nThe online assessment had a sliding window problem (longest substring without repeating characters) and an SQL query using GROUP BY.\nTechnical round questions: what is the difference between PUT and PATCH, explain ACID properties, how would you design a rate limiter, what is the N+1 query problem.\nThe HR round was about teamwork and relocation."
+        }
+      ]
+    },
+    "reference": {
+      "expected_missing_skills": [
+        "Kubernetes",
+        "CI/CD",
+        "Prometheus",
+        "Kafka"
+      ],
+      "expect_merged": true
+    }
+  },
+  {
+    "id": "data-analyst-fresher",
+    "inputs": {
+      "company": "Zenalytics",
+      "role": "Data Analyst",
+      "resume_text": "Meera Iyer\nData Analyst (Fresher)\n\nSKILLS: SQL, Python, Pandas, Excel, Power BI, Statistics\n\nEXPERIENCE\nData Analyst Intern, RetailWorks (Jun 2025 - Dec 2025)\n- Cleaned and analysed 200k sales records with Pandas and built a weekly Power BI dashboard for the sales team.\n- Used regression analysis in Excel to forecast demand for 12 product lines.\n\nPROJECTS\nCustomer Churn Analysis - Python, Pandas, scikit-learn: logistic regression on a telecom dataset, 78% accuracy.\nHospital Wait-Time Dashboard - Power BI dashboard built from public data with DAX measures.\n\nEDUCATION\nB.Sc Statistics, 2022-2025, CGPA 8.9\n",
+      "jd_text": "Data Analyst at Zenalytics. Write advanced SQL, build dashboards in Tableau, run A/B tests, and automate reporting with Airflow. Knowledge of dbt and Snowflake is a plus.",
+      "pages": [
+        {
+          "url": "https://example.com/zenalytics-interview-1",
+          "text": "Zenalytics Data Analyst interview experience\nThere were three rounds: an SQL test, a technical interview and a managerial round.\nSQL test: they asked the difference between INNER JOIN and LEFT JOIN, and a question using window functions to rank customers by revenue.\nTechnical interview: the interviewer asked how I handle missing values in a dataset, what a p-value means, and how to design an A/B test. I was also asked to walk through a dashboard I had built.\nManagerial round: asked about a time I disagreed with a stakeholder."
+        },
+        {
+          "url": "https://example.com/zenalytics-interview-2",
+          "text": "Zenalytics interview questions asked - analyst role\nQuestions asked: what is the difference between RANK and DENSE_RANK, how do you handle missing values, explain what a p-value means, how would you set up an A/B test for a new checkout page.\nThe managerial round was a discussion about prioritising reports with conflicting deadlines."
+        }
+      ]
+    },
+    "reference": {
+      "expected_missing_skills": [
+        "Tableau",
+        "A/B testing",
+        "Airflow",
+        "dbt",
+        "Snowflake"
+      ],
+      "expect_merged": true
+    }
+  },
+  {
+    "id": "ml-engineer-fresher",
+    "inputs": {
+      "company": "Nimbus AI",
+      "role": "Machine Learning Engineer",
+      "resume_text": "Karthik Menon\nMachine Learning Engineer (Fresher)\n\nSKILLS: Python, PyTorch, scikit-learn, NumPy, Pandas, SQL, Git, Flask\n\nEXPERIENCE\nML Intern, Sensorix (Jan 2026 - Present)\n- Trained a PyTorch CNN to classify machine-vibration signals, reaching 91% F1 on held-out data.\n- Exposed the model through a Flask endpoint used by the maintenance team.\n\nPROJECTS\nSentiment Classifier - fine-tuned DistilBERT on product reviews using Hugging Face Transformers.\nHouse Price Predictor - XGBoost regression with feature engineering and cross-validation.\n\nEDUCATION\nB.Tech AI & Data Science, 2022-2026, CGPA 8.6\n",
+      "jd_text": "Machine Learning Engineer at Nimbus AI. Train and deploy deep learning models, build RAG pipelines with LangChain, manage experiments with MLflow, and serve models using Docker and Kubernetes on AWS.",
+      "pages": [
+        {
+          "url": "https://example.com/nimbus-ai-interview-1",
+          "text": "Nimbus AI ML Engineer interview experience\nRound 1 was a technical screen. They asked me to explain the bias-variance tradeoff, how to handle class imbalance, and the difference between precision and recall.\nRound 2 was a deep-dive on my projects. The interviewer asked me to explain backpropagation and how I would prevent overfitting in a neural network.\nRound 3 was HR: why Nimbus AI and my expected salary."
+        },
+        {
+          "url": "https://example.com/nimbus-ai-interview-2",
+          "text": "Nimbus AI interview questions asked\nTechnical round questions asked: explain the bias-variance tradeoff, what is the difference between precision and recall, how do you deal with imbalanced data, explain the attention mechanism in transformers.\nThe HR round covered notice period and relocation."
+        }
+      ]
+    },
+    "reference": {
+      "expected_missing_skills": [
+        "LangChain",
+        "RAG",
+        "MLflow",
+        "Docker",
+        "Kubernetes",
+        "AWS"
+      ],
+      "expect_merged": true
+    }
+  }
+]

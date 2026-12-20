@@ -1,0 +1,19 @@
+# Lightweight set for CI: tests use fake models, so no torch / sentence-transformers needed.
+fastapi
+httpx
+python-multipart
+uvicorn
+requests
+beautifulsoup4
+langchain-core>=0.3
+langchain-community
+langchain-text-splitters
+langgraph>=0.4
+langsmith>=0.4
+pydantic
+python-dotenv
+scikit-learn
+numpy
+pypdf
+python-docx
+pytest

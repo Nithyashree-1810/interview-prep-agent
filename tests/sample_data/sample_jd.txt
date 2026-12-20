@@ -1,0 +1,2 @@
+We are looking for a Generative AI Engineer with strong Python, FastAPI and LangChain experience.
+You will build RAG pipelines, work with vector databases, and deploy services on Azure with Docker.
